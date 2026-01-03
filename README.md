@@ -44,7 +44,3 @@ Pozitív említések: A Ford végzett az élen 82%-os pozitív aránnyal.
 Semleges említések: A Volkswagen esetében kiugróan magas (40%) a semleges bejegyzések aránya.
 
 Negatív említések: Mindhárom márka esetében alacsony maradt (7-8%).
-
-Visuals: Ha készítettél a beadandóhoz grafikont (pl. egy barchartot a pozitív/negatív arányokról), azt képként illeszd be a README-be, mert az adatelemzős projekteknél a vizualizáció nagyon sokat dob az összképen.
-
-Szeretnéd, hogy készítsek egy .gitignore fájlt is, amivel elrejtheted az ideiglenes fájlokat a feltöltésnél?
